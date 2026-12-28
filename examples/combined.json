@@ -1,0 +1,18 @@
+{
+  "records": [
+    {
+      "id": "arith-product",
+      "evaluator": "exact_match",
+      "reference": "51",
+      "prediction": " 51 ",
+      "normalize": {"strip": true, "collapse_whitespace": true}
+    },
+    {
+      "id": "validate-email",
+      "evaluator": "regex",
+      "pattern": "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}",
+      "mode": "fullmatch",
+      "prediction": "team@example.org"
+    }
+  ]
+}

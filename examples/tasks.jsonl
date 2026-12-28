@@ -1,0 +1,9 @@
+{"id": "arith-product", "evaluator": "exact_match", "reference": "51", "normalize": {"strip": true, "collapse_whitespace": true}}
+{"id": "chem-gold", "evaluator": "exact_match", "reference": "Au", "normalize": {"strip": true, "lowercase": true}}
+{"id": "geo-france", "evaluator": "exact_match", "reference": "Paris", "normalize": {"strip": true, "lowercase": true, "remove_punctuation": true}}
+{"id": "code-add", "evaluator": "pass_at_k", "k": 1, "reference": "def add(a, b):\n    return a + b", "sample_evaluator": "exact_match", "normalize": {"strip": true, "collapse_whitespace": true}}
+{"id": "code-is-even", "evaluator": "pass_at_k", "k": 2, "n": 5, "c": 3}
+{"id": "extract-iso-date", "evaluator": "regex", "pattern": "\\b(\\d{4}-\\d{2}-\\d{2})\\b", "mode": "search", "group": 1, "expected": "2026-03-14", "normalize": {"strip": true}}
+{"id": "validate-email", "evaluator": "regex", "pattern": "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}", "mode": "fullmatch", "flags": ["IGNORECASE"]}
+{"id": "struct-forecast", "evaluator": "json_schema", "schema": {"type": "object", "required": ["city", "unit", "high_c"], "additionalProperties": false, "properties": {"city": {"type": "string", "minLength": 1}, "unit": {"type": "string", "enum": ["celsius"]}, "high_c": {"type": "number", "minimum": -90, "maximum": 60}, "alerts": {"type": "array", "items": {"type": "string"}}}}}
+{"id": "struct-route", "evaluator": "json_schema", "schema": {"type": "object", "required": ["origin", "destination", "stops"], "properties": {"origin": {"type": "string"}, "destination": {"type": "string"}, "stops": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["name", "km"], "properties": {"name": {"type": "string"}, "km": {"type": "number", "minimum": 0}}}}}}}

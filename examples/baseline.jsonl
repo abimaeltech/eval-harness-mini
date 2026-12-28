@@ -1,0 +1,9 @@
+{"id": "arith-product", "prediction": "51"}
+{"id": "chem-gold", "prediction": "au"}
+{"id": "geo-france", "prediction": "Paris."}
+{"id": "code-add", "samples": ["def add(a, b):\n    return a + b", "def add(a, b):\n    return a - b", "def add(a, b):\n    return a + b", "def add(a, b):\n    return a * b", "def add(a, b):\n    return a + b"]}
+{"id": "code-is-even", "n": 5, "c": 3}
+{"id": "extract-iso-date", "prediction": "Release date: 2026-03-14 (UTC)"}
+{"id": "validate-email", "prediction": "Eval.Harness@Example.com"}
+{"id": "struct-forecast", "prediction": "{\"city\": \"Lisbon\", \"unit\": \"celsius\", \"high_c\": 22.5, \"alerts\": [\"wind\"]}"}
+{"id": "struct-route", "prediction": "{\"origin\": \"Porto\", \"destination\": \"Faro\", \"stops\": [{\"name\": \"Coimbra\", \"km\": 120.0}, {\"name\": \"Lisbon\", \"km\": 310.5}]}"}
